@@ -1,5 +1,3 @@
-# Battery care
-
 - Do not exceed 1C of charging speed. TL;DR: if battery is 5200 mAh, don't charge at more than 5.2 A.
 - To minimize battery degradation, store at 40% charge, and then charge before using it.
 - Always do balanced charging.
