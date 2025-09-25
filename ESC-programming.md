@@ -1,4 +1,3 @@
-# ESC programming
 - Minimize punch to start with, gradually bring it up but do not exceed the default unless prioritizing performance over longevity.
 - Adjust battery low voltage threshold to protect battery.
 - Turbo timing to 4 degrees.
