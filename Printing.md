@@ -1,0 +1,13 @@
+## Printing
+- RUDE: Make sure 98A (or harder) TPU is used. CC3D 72D works great if you can get a spool (see further down for additional TPU brand recommendations). Going above 72D gives diminishing returns in terms of durability.
+- Dry TPU spool before printing to minimize stringing. 55-60 C for 6 hours if manufacturer recommendations are not available.
+- Use cleaning filament or do a cold pull before printing TPU if printing after abrasive materials (such as PC-CF).
+- Do not print directly from dryer as filament bends more easily when warm and that can jam more easily in extruder, place spool in a filament box after drying and print from that instead.
+- For TPU, highly recommended to use a filament box with tuned RS bearings. To tune the bearings, remove rubber seals, clean with 91% IPA / compressed air, then lubricate with WD-40. Do not place back rubber seals. This procedure makes the bearings roll very freely (obviously cannot be used with heavy loads afterwards). You should reliably be able to get at least 8-10 mm^3/s volumetric speed with these changes, assuming a good extruder.
+- Using the above tuning with a TUSH also works (but exposed filament spool can gather dust which over time might cause extruder jams). TUSH does not protect against the spool falling, take that into account.
+- Make sure filament is properly tuned, at a minimum calibrate temperature, MVS, Flow rate and PA. Tune retraction as needed, guide: https://ellis3dp.com/Print-Tuning-Guide/.
+- For PC parts, annealing immediately after printing is recommended. Poor man's annealing = once printing is finished, place cover on top of parts, set bed to 100 C for at least 2 hours (temperature / time depends on manufacturer recommendations, adjust as needed). Convection oven / air fryer may be able to be used, but do not use oven where food is cooked.
+- For PC parts, enclosure and chamber temperature is critical.
+- < 50 C => Prusament PC-CF.
+- 50-65 C => PC/PETG blend.
+- 100+ C => Pure PC.
