@@ -1,4 +1,6 @@
-#### Quick links
+### Quick links ###
+
+***
 
 Printing
 1. [Tips](/iniqy/RUDE/wiki/Printing)
