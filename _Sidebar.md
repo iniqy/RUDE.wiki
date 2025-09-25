@@ -1,3 +1,5 @@
+# Quick links
+
 Printing
-* Tips
-* Filaments
+1. [Tips](/wiki/Printing)
+2. Filaments
