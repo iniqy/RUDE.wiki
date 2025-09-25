@@ -1,6 +1,8 @@
 # Maintenance tips
-- Dirt/water/sand are the main enemies. Clean your car after a session if it was exposed too much .
-- Cleaning tips:
+
+Dirt/water/sand are the main enemies. Clean your car after a session if it was exposed too much .
+
+Cleaning tips:
 * Use baby wipes.
 * Use a old brush, e.g. discarded toothbrush to clean some of the crevices.
 * Portable small blowers are awesome, use them as you would use compressed air cans.
