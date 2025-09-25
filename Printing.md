@@ -41,7 +41,12 @@
 - Priline Superhard PC-CF. PC-CF/PLA blend (citation needed). Seems to have a bit of GF as well? It has the consistency of PETG-CF in terms of stiffness and temperature resistance. Not recommended for RUDE.
 - Prusament PC-CF. Excellent results, but hard to get (most of the time it's out of stock so subscribe for availability notifications). Annealing is recommended for temperature resistance (but not really needed for Robak/RUDE motor plate), but annealing does not seem to improve other properties, so it's kinda optional.
 
+### ASA/ABS
+
+- As a general guideline, ASA benefits significantly from being printed enclosed, and with chamber heating (similar to PC, but to lower temperature target). Aim for minimum 50 C. Annealing not recommended (as it's not a crystalline polymer), let part cool down in chamber until ambient temperature instead.
+- Polymaker ASA. Aim for 60 C chamber temperature if possible. Good impact resistance. 
+- For motor plates and diff cases, ASA-Kevlar works better than plain ASA/ABS (ASA-CF may be similar in this regard).
+
 ### Others
 - Matterhackers PA12-GF. Great to print Robak's chassis with once dialed in. Best time to buy is in Summer sale. Works very well for steering parts even on RUDE.
 - Polymaker PA6-GF25. Filament absorbs moisture like crazy but prints great after drying (70 C for at least 24 hrs). Printing at 295 C nozzle / 45 C bed (yes, that low! needed for warp free tech). Using mouse ears and Magigoo PA is recommended. Still need to try annealing / moisture conditioning.
-- Polymaker ASA. Make sure to print enclosed and at least 50 C chamber temperature (ideal: 60 C). Good impact resistance. Annealing not recommended (as it's not a crystalline polymer), let part cool down in chamber until ambient temperature instead.
